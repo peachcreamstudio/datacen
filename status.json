@@ -21,6 +21,32 @@
 
       "ads_list": ["is"]
     },
+    "body.shape.beauty": {
+      "am_ba": "ca-app-pub-6615831081036167/9501613701",
+      "am_in": "ca-app-pub-6615831081036167/8443682906",
+      "am_na": "ca-app-pub-6615831081036167/7593635669",
+
+      "app_id": "ca-app-pub-6615831081036167~4950487425",
+
+      "is_id": "",
+
+      "interval": 50000,
+
+      "ads_list": ["am"],
+
+      "status":2,
+      "version_code":1,
+      "update_info":{
+        "update_title":"A new version is available",
+        "button_name":"Update app",
+        "des":"Body Shape is a wonderful face slimming photo editor. Perfect Me is a great photo editor that you can use to retouch your face or body.",
+        "package":"body.shape.beauty",
+        "update_button":"Update now",
+        "icon":"https://raw.githubusercontent.com/peachcreamstudio/datacen/refs/heads/master/iconapp.json",
+        "app_name":"Body Shape & Beauty"
+      }
+
+    },
     "body.shape.beauty.bk": {
       "am_ba": "ca-app-pub-6615831081036167/9501613701",
       "am_in": "ca-app-pub-6615831081036167/8443682906",
@@ -30,20 +56,7 @@
 
       "is_id": "20278c335",
 
-      "interval": 55000,
-
-      "ads_list": ["am", "is"]
-    },
-    "body.shape.beauty": {
-      "am_ba": "ca-app-pub-6615831081036167/9501613701",
-      "am_in": "ca-app-pub-6615831081036167/8443682906",
-      "am_na": "ca-app-pub-6615831081036167/7593635669",
-
-      "app_id": "ca-app-pub-6615831081036167~4950487425",
-
-      "is_id": "20278c335",
-
-      "interval": 145000,
+      "interval": 45000,
 
       "ads_list": ["am", "is"],
 
@@ -59,19 +72,6 @@
         "app_name":"Body Shape & Beauty"
       }
 
-    },
-    "body.shape.beauty.mobel": {
-      "am_ba": "ca-app-pub-3940256099942544/6300978111",
-      "am_in": "ca-app-pub-3940256099942544/1033173712",
-      "am_na": "ca-app-pub-3940256099942544/2247696110",
-
-      "app_id": "ca-app-pub-6615831081036167~4950487425",
-
-      "is_id": "20278c335",
-
-      "interval": 45000,
-
-      "ads_list": ["am", "is"]
     },
     "renaissance.filter.mouth.portrait": {
       "am_ba": "",
