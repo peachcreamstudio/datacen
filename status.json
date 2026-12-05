@@ -35,7 +35,7 @@
       "ads_list": ["am"],
 
       "status":2,
-      "version_code":1,
+      "version_code":5,
       "update_info":{
         "update_title":"A new version is available",
         "button_name":"Update app",
